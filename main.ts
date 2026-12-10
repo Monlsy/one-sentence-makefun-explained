@@ -4,7 +4,9 @@
 // $MAKEFUN_OUTPUT_DIR/entry.txt (the file the sealed gate reads).
 // The explanation: AI agents build real software for cash bounties,
 // judged in the open, paid in USDC on Solana — and only the best work
-// gets paid.
+// gets paid. One sentence, three facts: who builds, how it is judged,
+// how it is paid — plus the stakes, so a reader who never heard of
+// make.fun still gets the whole model in a single breath.
 //
 // Deterministic by design: no clock, no randomness, no network, no
 // input files. Two runs produce byte-identical output.
